@@ -1,0 +1,52 @@
+:root {
+  --bg: #f5eddc;
+  --surface: rgba(255, 249, 237, 0.8);
+  --surface-strong: #fff7ea;
+  --card-border: rgba(82, 52, 26, 0.12);
+  --text: #2e2417;
+  --muted: #6d5a42;
+  --headline: #1e1a14;
+  --accent: #c9712e;
+  --accent-deep: #8a4c1b;
+  --success: #2a7e4a;
+  --shadow: 0 22px 70px rgba(93, 61, 30, 0.12);
+  --heading: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif;
+  --body: 'Avenir Next', 'Segoe UI', sans-serif;
+  color: var(--text);
+  font: 16px/1.5 var(--body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(255, 210, 132, 0.45), transparent 28%),
+    radial-gradient(circle at right, rgba(94, 151, 107, 0.28), transparent 24%),
+    linear-gradient(180deg, #f4ead3 0%, #efe4cf 42%, #f7f0df 100%);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
